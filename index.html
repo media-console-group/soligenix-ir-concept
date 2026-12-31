@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Soligenix (Nasdaq: SNGX) | Investor Relations Concept</title>
+<meta name="description" content="Independent design concept, Not affiliated with Soligenix, Inc. Rare disease programs, dusquetide for Behçet's disease, ThermoVax heat-stable vaccines and quarterly results (Nasdaq: SNGX).">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&amp;family=Zilla+Slab:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+/* mc:tokens */
+:root{
+  /* palette.mjs --brand "#f47b20,#003e7e,#3baf49" --strategy full-palette  (full-palette)
+     accent   #f47b20 oklch(0.71 0.175 50.9)
+     accent-2 #3baf49 oklch(0.667 0.176 145.2)
+     deep     #003e7e oklch(0.37 0.122 255.1)
+     measured: white on --accent-ink 7.46:1, --accent-ink on --paper 7.25:1, --text-mid on --tint 5.62:1 */
+  --H: 50.9; --Hn: 255.1;
+  --accent:        oklch(0.71 0.175 50.9); /* bright: fills on light stock; text only on dark where --check proves >= 4.5; real */
+  --accent-lo:     oklch(0.71 0.175 50.9 / 0.14);
+  --accent-lt:     oklch(0.86 0.084 50.9); /* bright accent ON dark surfaces */
+  --accent-ink:    oklch(0.46 0.120 50.9); /* TEXT, links, primary-button background */
+  --accent-ink-d:  oklch(0.40 0.104 50.9); /* hover */
+  --accent-2:      oklch(0.667 0.176 145.2); /* real */
+  --accent-2-lt:   oklch(0.86 0.140 145.2);
+  --accent-2-ink:  oklch(0.46 0.143 145.2);
+  --ink:           oklch(0.26 0.030 255.1); /* headings */
+  --deep:          oklch(0.37 0.122 255.1); /* permanently dark band; real */
+  --deep-2:        oklch(0.30 0.098 255.1); /* gravest band / footer */
+  --paper:         oklch(0.99 0.004 255.1);
+  --card:          oklch(0.996 0.001 255.1);
+  --tint:          oklch(0.965 0.019 50.9); /* .sec-tint band, concept note, card interiors */
+  --tint-2:        oklch(0.91 0.035 50.9); /* borders, ghost outlines, the darker of two light bands */
+  --text:          oklch(0.31 0.030 255.1);
+  --text-mid:      oklch(0.49 0.030 255.1);
+  --line:          oklch(0.30 0.010 255.1 / 0.13);
+  --line-d:        oklch(0.98 0.011 50.9 / 0.14);
+  /* surface-slot defaults (foundation surface block); retune in surface.css */
+  --sheet-edge:    oklch(0.40 0.104 50.9 / 0.26);
+  --blind:         oklch(1.00 0.000 0 / 0.5);
+  --blind-k:       oklch(1.00 0.000 0 / 0.85);
+  --sheet-neg:     oklch(0.98 0.011 50.9 / 0.05);
+  --serif:         'Open Sans', system-ui, sans-serif;
+  --sans:          'Open Sans', system-ui, sans-serif;
+  --mono:          'Red Hat Mono', ui-monospace, monospace;
+  --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* mc:substrate 9576b9be1505 */
+/* mediaconsole substrate: inlined by scripts/scaffold.mjs, identical on every page. Never edit or retype it;
+   override in page/layer.css or page/surface.css (both load after it). Band: all. Hue-parametric: colours are
+   tokens or oklch(... var(--Hn)). Integrity: opaque nav, content visible without JS, print and forced-colors safe. */
+:where(:root){--wrap:1140px;--ease:cubic-bezier(0.22, 1, 0.36, 1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:88px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img,svg{display:block;max-width:100%} button{font:inherit;cursor:pointer}
+::selection{background:var(--accent-lt);color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.sec-dark :focus-visible,.snapshot :focus-visible,footer :focus-visible{outline-color:var(--accent-lt)}
+.wrap{width:min(var(--wrap),100% - 44px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px;font-size:.85rem;transition:top .2s var(--ease)}
+.skip-link:focus{top:12px}
+.concept-note{background:var(--tint);color:var(--accent-ink-d);font-size:.78rem;text-align:center;padding:8px 16px;position:relative;z-index:101}
+.concept-note a{color:inherit;font-weight:600;text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.35rem,5.3vw,4rem)} h2{font-size:clamp(1.7rem,3.4vw,2.5rem)} h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.lead{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.55;color:var(--text-mid)}
+/* four house buttons: primary + ghost on light stock, primary-light + ghost-light on dark stock.
+   Text on dark uses --accent-lt, never --accent (D16: --accent may be a mid-L real brand colour; it is a fill). */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 22px;border-radius:8px;font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em;border:1.5px solid transparent;background:transparent;transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{transform:translateY(-1px)} .btn .arw{font-family:var(--mono);transition:transform .2s var(--ease)} .btn:hover .arw{transform:translateX(3px)}
+.btn-primary{background:var(--accent-ink);color:#fff} .btn-primary:hover{background:var(--accent-ink-d)}
+.btn-ghost{border-color:var(--tint-2);color:var(--accent-ink)} .btn-ghost:hover{background:var(--tint);border-color:var(--accent-ink)}
+.btn-primary-light{background:var(--accent-lt);color:var(--deep)} .btn-primary-light:hover{background:var(--tint)}
+.btn-ghost-light{border-color:oklch(0.98 0.01 var(--Hn)/.4);color:#fff} .btn-ghost-light:hover{background:oklch(0.98 0.01 var(--Hn)/.1)}
+/* nav: opaque by rule (no translucency, no blur); markup is emitted by scaffold.mjs from page.json */
+.site-nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s var(--ease)}
+.site-nav.scrolled{box-shadow:0 6px 24px oklch(0.3 0.02 var(--Hn)/.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav-brand{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+.nav-logo{display:flex;align-items:center;flex:none}
+.nav-logo img{height:26px;width:auto}
+.nav-name{font-family:var(--serif);font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.nav-tick{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--text-mid);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a:not(.btn){font-size:.86rem;font-weight:500;color:var(--text-mid);transition:color .2s var(--ease)}
+.nav-links a:not(.btn):hover{color:var(--accent-ink)}
+.nav-links a.active{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.nav-burger{display:none;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bands: FLAT FILLS, the floor only; page/surface.css must override them (verify FAILs flat pages) */
+main{display:block;overflow-x:clip}   /* a translated reveal or wide motif can never widen the page */
+main>section{padding:clamp(56px,8vw,104px) 0}
+.sec-white{background:var(--paper)} .sec-tint{background:var(--tint)}
+.sec-dark{background:var(--deep);color:oklch(0.9 0.008 var(--Hn))}
+.sec-dark h1,.sec-dark h2,.sec-dark h3{color:#fff} .sec-dark .eyebrow{color:var(--accent-lt)} .sec-dark .eyebrow::before{background:var(--accent)}
+.sec-dark .lead{color:oklch(0.86 0.01 var(--Hn))}
+.sec-head{max-width:660px;margin-bottom:clamp(36px,5vw,56px)} .sec-head p{margin-top:14px}
+/* data sits on its own plate: table.fin cells are transparent, never paint a band behind figures */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.fin{width:100%;border-collapse:collapse;min-width:540px;font-size:.92rem}
+table.fin caption{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+table.fin th,table.fin td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}
+table.fin tbody tr:last-child td{border-bottom:none}
+table.fin td.num{font-family:var(--mono);text-align:right;color:var(--ink);font-weight:500}
+table.fin thead th{font-weight:700;color:var(--ink);background:var(--card)}
+footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 28px}
+.fls{padding:32px 0 0;font-size:.78rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn));max-width:98ch} .fls b{color:oklch(0.85 0.01 var(--Hn))}
+.fls a{color:inherit;text-decoration:underline} .fls+.fls{padding-top:14px}
+.market-note{padding-top:18px;margin-top:18px;border-top:1px solid var(--line-d);font-size:.72rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn))}
+/* reveal: hidden only once motion.js has set html.js, so no-JS and JS failure show everything.
+   Direction variants set --reveal-from (components/motion-extra.css); stagger with style="--d:.08s". */
+.reveal{transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal:not(.in){opacity:0;transform:var(--reveal-from,translateY(20px))}
+/* motif pause: motion.js toggles .paused on #hero-motif off-screen, in a hidden tab, or via [data-motif-toggle] */
+.paused,.paused::before,.paused::after,.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@media (max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:2px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px 20px;opacity:0;transform:translateY(-10px);visibility:hidden;pointer-events:none;transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s;box-shadow:0 16px 30px oklch(0.3 0.02 var(--Hn)/.08)}
+  .nav-links.open{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+  .nav-links li{width:100%} .nav-links a:not(.btn){display:block;padding:12px 0} .nav-links .btn{margin-top:10px;display:inline-flex}
+}
+@media (max-width:768px){ .footer-links a,.contact-col a{min-height:44px;display:flex;align-items:center} }   /* 44px tap targets; (0,1,1) so layer.css can restyle */
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transition:none} .js .reveal:not(.in){opacity:1;transform:none}
+  .btn:hover{transform:none} [class*="motif"]{animation:none!important} [data-motif-toggle]{display:none}
+}
+/* print (D12): decoration off, every reveal shown, dark bands re-inked dark-on-white (backgrounds may not print).
+   A custom dark band must carry .sec-dark so this, its focus ring and its heading colour all apply. */
+@media print{
+  *,*::before,*::after{background-image:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .site-nav{position:static} .nav-burger,.skip-link,[data-motif-toggle]{display:none!important}
+  .js .reveal:not(.in){opacity:1!important;transform:none!important}
+  .sec-dark,.sec-dark *,.hero,.hero *,.snapshot,.snapshot *,footer,footer *{background-color:transparent!important;color:#111!important;border-color:#bbb!important}
+  .sec-white,.sec-tint,.sec-dark,footer{background-color:#fff!important;border-top:1px solid #bbb}
+  .btn{background:transparent!important;color:#111!important;border-color:#111!important}
+  .table-scroll{overflow:visible;background:#fff!important}
+  main>section{padding:28px 0}
+}
+/* forced colors: the UA repaints every band to Canvas, so bands get a system seam instead */
+@media (forced-colors:active){
+  .sec-white,.sec-tint,.sec-dark,footer{background-image:none;border-top:1px solid CanvasText}
+  .btn{border-color:ButtonText}
+  .nav-burger span{forced-color-adjust:none;background:CanvasText}
+  .table-scroll{border-color:CanvasText}
+}
+/* mc:nav (computed: the listing chip stops fitting beside logo + burger) */
+@media (max-width:336px){.nav-tick{display:none}}
+/* mc:layer */
+:root{--slab:'Zilla Slab',Rockwell,serif;--seam:56%;--edge:max(22px,calc((100vw - var(--wrap))/2))}
+h1,h2{font-weight:300;letter-spacing:-.022em}
+h1{font-size:clamp(2.5rem,4.9vw,4.1rem);line-height:1.04}
+h2{font-size:clamp(1.8rem,3.1vw,2.55rem);text-wrap:balance}
+h3{font-family:var(--slab);font-weight:600}
+.eyebrow{letter-spacing:.14em}
+.eyebrow::before{border-radius:0;width:18px;height:3px}
+sup.fn{font-family:var(--mono);font-size:.66em;line-height:0;margin-left:1px}
+sup.fn a{color:var(--accent-ink);padding:0 2px}
+
+/* navy header: the logo is orange + white, so it sits on the company's navy */
+.concept-note{background:var(--tint)}
+.site-nav{background:var(--deep-2);border-bottom:3px solid var(--accent)}
+.site-nav .nav-logo img{height:40px}
+.nav-inner{height:72px}
+.nav-tick{color:oklch(.86 .02 255);border-color:oklch(.98 .01 255/.25)}
+.nav-links{gap:22px}
+.nav-links a:not(.btn){color:oklch(.9 .02 255);font-size:.84rem}
+.nav-links a:not(.btn):hover{color:var(--accent-lt)}
+.nav-links a.active{color:#fff}
+.nav-links .btn-primary{background:var(--accent-lt);color:var(--deep-2)}
+.site-nav :focus-visible{outline-color:var(--accent-lt)}
+.nav-burger span{background:#fff}
+@media (max-width:900px){.nav-links{background:var(--deep-2)}}
+@media (min-width:901px) and (max-width:1100px){.nav-tick{display:none}.nav-links{gap:14px}}
+
+/* one asymmetric seam down the whole page: 56 / 44 */
+main>section.split{padding:0;display:grid;grid-template-columns:56fr 44fr;align-items:stretch}
+main>section.split.flip{grid-template-columns:56fr 44fr}
+.half{min-width:0;margin:0;position:relative}
+.half-in{max-width:620px;padding:clamp(52px,6vw,88px) 0}
+.text-l{padding:0 48px 0 var(--edge);display:flex;align-items:center}
+.text-r{padding:0 var(--edge) 0 48px;display:flex;align-items:center}
+.flip>.text-r{padding-left:44px}
+.half-in>p{margin-top:14px}
+.half-in>h2+p{margin-top:18px}
+.half-in h3{margin-top:28px;color:var(--ink)}
+.sec-dark .half-in h3{color:#fff}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px!important}
+
+/* hero */
+.hero .half-in{padding:clamp(40px,4.6vw,64px) 0}
+.hero h1{margin-bottom:22px;max-width:15ch}
+.proofs{list-style:none;margin-top:34px;border-top:1px solid var(--tint-2)}
+.proofs li{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--tint-2)}
+.proofs b{font-family:var(--slab);font-weight:500;font-size:2.2rem;line-height:1;color:var(--ink);white-space:nowrap}
+.proofs span{font-size:.92rem;color:var(--text-mid);line-height:1.45}
+.panel{background-color:var(--deep);color:#fff;display:flex;align-items:center;padding:clamp(36px,4vw,56px) var(--edge) clamp(36px,4vw,56px) clamp(22px,2.6vw,36px)}
+.panel-in{width:100%;max-width:560px}
+.panel h2.panel-h{color:#fff;font-family:var(--slab);font-weight:500;font-size:clamp(1.5rem,2.2vw,1.95rem);letter-spacing:0;margin-bottom:22px}
+.desig-wrap{background:transparent;border:0;border-radius:0;overflow-x:auto}
+table.fin.desig{min-width:0;table-layout:fixed}
+table.fin.desig caption{background:transparent;color:oklch(.86 .02 255);padding:0 0 12px;border-bottom:2px solid var(--accent);text-transform:none;letter-spacing:0;font-size:.74rem}
+table.fin.desig caption sup.fn a{color:var(--accent-lt)}
+table.fin.desig th,table.fin.desig td{border-bottom:1px solid oklch(.98 .01 255/.16);padding:13px 4px;text-align:center;background:transparent;color:#fff}
+table.fin.desig thead th{font-family:var(--mono);font-size:.64rem;font-weight:500;letter-spacing:.02em;text-transform:uppercase;color:oklch(.9 .02 255);background:transparent;vertical-align:bottom;line-height:1.35}
+table.fin.desig tr>:first-child{text-align:left;width:34%}
+table.fin.desig tbody th{font-family:var(--slab);font-size:1.02rem;font-weight:600;line-height:1.2}
+table.fin.desig tbody th small{display:block;font-family:var(--sans);font-weight:400;font-size:.74rem;color:oklch(.84 .03 255)}
+.desig i{display:inline-block;width:20px;height:20px;border-radius:50%;vertical-align:middle;position:relative}
+.desig i.on{background:var(--accent)}
+.desig i.off{width:10px;height:2px;border-radius:0;background:oklch(.98 .01 255/.3)}
+.desig i.motif-dot::after{content:'';position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--accent-lt);opacity:0;animation:motif-ring 6.6s ease-out infinite;animation-delay:calc(var(--i)*.45s + .6s)}
+@keyframes motif-ring{0%{opacity:.9;transform:scale(.7)}12%{opacity:0;transform:scale(1.35)}100%{opacity:0;transform:scale(1.35)}}
+.panel-note{font-size:.8rem;color:oklch(.86 .02 255);margin-top:16px;line-height:1.5}
+.motif-btn{margin-top:12px;min-height:44px;padding:8px 16px;background:transparent;color:#fff;border:1px solid oklch(.98 .01 255/.35);border-radius:6px;font-size:.76rem}
+.panel :focus-visible{outline-color:var(--accent-lt)}
+
+/* colour fields with one figure */
+.figure-field{background-color:var(--accent);color:var(--ink);display:flex;align-items:center;justify-content:center;min-height:460px}
+.temp{background-color:var(--deep-2);color:#fff;display:flex;align-items:center;justify-content:flex-end;min-height:480px;padding-right:48px}
+.temp .field-in{padding:56px 0 56px var(--edge);max-width:calc(620px + var(--edge))}
+.temp .field-label{max-width:42ch}
+.field-in{padding:48px clamp(22px,4vw,56px);max-width:600px}
+.huge{font-family:var(--slab);font-weight:500;font-size:clamp(7rem,15vw,13.5rem);line-height:.86;letter-spacing:-.03em;white-space:nowrap}
+.huge span{font-size:.42em;letter-spacing:0;font-weight:400}
+.field-label{margin-top:26px;font-size:clamp(1.05rem,1.6vw,1.3rem);line-height:1.45;max-width:30ch;font-weight:600}
+.figure-field .field-label{color:var(--ink)}
+.figure-field sup.fn a{color:var(--ink)}
+.temp .huge{color:var(--accent-lt)}
+.temp .field-label{font-weight:400;color:#fff}
+.temp sup.fn a,.sec-dark sup.fn a{color:var(--accent-lt)}
+
+.ruled{list-style:none;margin-top:28px;border-top:2px solid var(--accent)}
+.ruled li{padding:14px 0;border-bottom:1px solid var(--line)}
+.ruled b{display:block;font-family:var(--slab);font-size:1.08rem;font-weight:600;color:var(--ink)}
+.ruled span{display:block;font-size:.93rem;line-height:1.55;margin-top:2px}
+.sec-dark .ruled li{border-bottom-color:var(--line-d)}
+.sec-dark .ruled b{color:#fff}
+
+.mol-col{display:flex;flex-direction:column;background-color:var(--card)}
+.mol{margin:0;padding:40px var(--edge) 8px 44px!important}
+.sgx942{padding:0 var(--edge) clamp(52px,6vw,88px) 44px;max-width:calc(620px + var(--edge))}
+.sgx942 p{margin-top:12px}
+.sgx942 h3{font-size:1.35rem;border-top:2px solid var(--accent);padding-top:18px}
+.mol,.hyp{display:flex;flex-direction:column;align-items:center;justify-content:center;background-color:var(--card);padding:48px clamp(22px,4vw,56px)}
+.mol img{width:100%;max-width:460px;height:auto;mix-blend-mode:multiply}
+.hyp img{width:100%;max-width:360px;height:auto;mix-blend-mode:multiply}
+figcaption{font-family:var(--mono);font-size:.68rem;color:var(--text-mid);margin-top:20px;line-height:1.5}
+
+/* pipeline */
+main>section#pipeline{padding:0 0 48px}
+.split.pipe-intro{display:grid;grid-template-columns:56fr 44fr;margin-bottom:48px;border-bottom:1px solid var(--tint-2)}
+.pipe{border-top:3px solid var(--deep)}
+.pipe-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.pipe-row b{display:block;font-family:var(--slab);font-size:1.15rem;font-weight:600;color:var(--ink)}
+.pipe-row>span:first-child{font-size:.88rem;line-height:1.4}
+.pipe-row>span:last-child{font-size:.9rem;line-height:1.45;color:var(--ink)}
+.pipe-head{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-mid);padding:10px 0}
+.pipe-head>span:last-child{font-size:.66rem!important;color:var(--text-mid)!important}
+.pipe-head>span:first-child{font-size:.66rem!important}
+.stages{display:grid;grid-template-columns:repeat(4,1fr)} .stages em{font-style:normal;text-align:right}
+.bar{display:block;height:18px;position:relative;background:linear-gradient(90deg,transparent calc(100% - 1px),var(--tint-2) 0) 0 0/25% 100%,var(--tint)}
+.bar i{display:block;height:100%;width:var(--w);background:var(--deep)}
+.pipe-row.ph .bar i{background:var(--accent-2)}
+.pipe-note{font-size:.84rem;color:var(--text-mid);margin-top:18px;max-width:none;line-height:1.6}
+
+/* results */
+blockquote{margin-top:22px;border-top:2px solid var(--accent);padding-top:18px}
+blockquote p{font-family:var(--slab);font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.35;color:var(--ink)}
+blockquote p.cite{font-family:var(--sans);padding:10px 0 0;font-size:.82rem;line-height:1.5;color:var(--text-mid)}
+.num-half{display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,6vw,80px) var(--edge) clamp(48px,6vw,80px) clamp(22px,2.4vw,34px);background-color:var(--deep);color:#fff}
+.num-half .table-scroll{border-radius:4px;color:var(--text)}
+table.fin.q{min-width:0;font-size:.86rem}
+table.fin.q th,table.fin.q td{padding:14px 10px}
+table.fin.q thead th{font-size:.74rem;line-height:1.3;text-align:right} table.fin.q thead th:first-child{text-align:left}
+table.fin.q tbody th{font-weight:600;line-height:1.3}
+.num-half .t-note{font-size:.82rem;line-height:1.6;margin-top:18px;color:oklch(.9 .02 255)}
+.num-half sup.fn a{color:var(--accent-lt)}
+
+/* team */
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.photo{min-height:560px;overflow:hidden}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:12px 18px;background:var(--deep-2);color:#fff}
+.people{list-style:none;margin-top:24px;border-top:2px solid var(--accent)}
+.people li{display:flex;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.people img,.mono-av{width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:50% 18%;flex:none}
+.mono-av{display:flex;align-items:center;justify-content:center;background:var(--deep);color:#fff;font-style:normal;font-family:var(--slab);font-size:1.2rem}
+.people b{display:block;color:var(--ink);font-size:.98rem} .people span{display:block;font-size:.85rem;line-height:1.4;color:var(--text-mid)}
+.board{font-size:.84rem;line-height:1.6;color:var(--text-mid)} .board b{color:var(--ink)}
+
+/* news and next steps */
+.news{list-style:none;margin-top:26px;border-top:2px solid var(--accent)}
+.news li{display:grid;grid-template-columns:116px 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);align-items:center}
+.news time{font-family:var(--mono);font-size:.74rem;color:var(--text-mid)}
+.news a{font-weight:600;color:var(--ink);line-height:1.4;min-height:48px;display:flex;align-items:center}
+.news a:hover{color:var(--accent-ink);text-decoration:underline}
+.action-field{background-color:var(--deep);color:#fff;display:flex;align-items:center;padding:clamp(48px,6vw,80px) var(--edge) clamp(48px,6vw,80px) clamp(22px,4vw,56px)}
+.action-field .field-in{padding:0;max-width:520px}
+.action-field h3{color:#fff;font-size:2rem}
+.action-field p{margin-top:10px}
+.cta-col{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px!important}
+address{font-style:normal;margin-top:30px;padding-top:22px;border-top:1px solid var(--line-d);font-size:.92rem;line-height:1.8;color:oklch(.9 .02 255)}
+address a{text-decoration:underline;display:inline-block;min-height:44px;line-height:44px}
+.action-field :focus-visible{outline-color:var(--accent-lt)}
+
+/* footer sources */
+.sources-wrap{border-bottom:1px solid var(--line-d);padding-bottom:20px}
+.src-h{font-family:var(--slab);font-size:1.2rem;color:#fff;margin-bottom:12px;font-weight:500}
+.sources{padding-left:20px;font-size:.8rem;line-height:1.5;columns:2;column-gap:48px}
+.sources li{break-inside:avoid;margin-bottom:4px;scroll-margin-top:100px}
+.sources a{display:block;min-height:34px;text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:900px){
+  main>section.split,main>section.split.flip,.split.pipe-intro{display:flex;flex-direction:column}
+  .text-l,.text-r,.flip>.text-r{padding:0 22px;display:block}
+  .half-in{padding:48px 0;max-width:640px;margin-inline:auto}
+  .panel{padding:40px 22px}
+  .figure-field{order:-1;min-height:0}
+  .temp{min-height:0}
+  .field-in{padding:44px 22px;width:100%;max-width:640px}
+  .mol-col{background-color:var(--card)}
+  .mol{padding:28px 22px 8px!important}
+  .sgx942{padding:0 22px 48px;max-width:640px;margin-inline:auto}
+  .hyp{padding:32px 22px}
+  .temp{padding-right:0}
+  .temp .field-in{padding:48px 22px}
+  .hyp img{max-width:220px}
+  .photo{order:-1;min-height:0;aspect-ratio:4/3}
+  .num-half{padding:40px 22px}
+  .action-field{padding:48px 22px}
+  .pipe-head{display:none}
+  .pipe-row{grid-template-columns:minmax(0,1fr);gap:8px}
+  .sources{columns:1}
+  .sources a{min-height:44px}
+}
+@media (max-width:560px){
+  .proofs li{grid-template-columns:1fr;gap:4px}
+  .huge{font-size:clamp(5.4rem,30vw,8rem)}
+  .news li{grid-template-columns:1fr;gap:0}
+  table.fin.desig th,table.fin.desig td{padding:11px 2px}
+  table.fin.desig thead th{font-size:.66rem}
+  table.fin.desig tr>:first-child{width:34%}
+  table.fin.desig tbody th{font-size:.92rem}
+  table.fin.q{font-size:.8rem} table.fin.q th,table.fin.q td{padding:12px 6px}
+  table.fin.q thead th{font-size:.68rem}
+}
+@media print{.panel,.num-half,.action-field,.temp{background-color:#fff!important;color:#111!important}.panel *,.num-half *,.action-field *,.temp *{color:#111!important}}
+@media (prefers-reduced-motion:reduce){.desig i.motif-dot::after{animation:none!important}}
+table.fin.desig tbody tr:last-child th{border-bottom:none}
+#dusquetide>.text-l{align-items:flex-start}
+#dusquetide>.text-l .half-in{margin-left:0}
+.huge{font-size:clamp(7rem,17vw,15rem)}
+@media (max-width:560px){.huge{font-size:clamp(5.4rem,30vw,8rem)}}
+#dusquetide h2{text-wrap:pretty}
+@media (min-width:901px){.temp{justify-content:center;padding-right:0}.temp .field-in{padding:56px 56px;max-width:640px;text-align:center}.temp .field-label{margin-inline:auto}.temp .ruled{text-align:left}}
+.f-links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-bottom:22px}
+.f-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:#fff;text-decoration:underline;text-underline-offset:4px}
+.nav-links .btn .arw{display:none}
+/* mc:surface */
+/* Surface system derived from the designation ledger: ruled rows on a 44px rhythm, the company's two brand hues as washes. */
+.sec-white.split.hero{background-image:linear-gradient(to bottom,var(--tint) 0,var(--paper) 260px),repeating-linear-gradient(to bottom,transparent 0 43px,oklch(.37 .122 255/.05) 43px 44px)}
+.hero .panel{background-image:linear-gradient(160deg,oklch(.71 .175 50.9/.16),transparent 45%),repeating-linear-gradient(to bottom,transparent 0 43px,oklch(.98 .01 255/.045) 43px 44px)}
+.sec-white{background-image:linear-gradient(to bottom,var(--tint) 0,var(--paper) 230px)}
+.sec-tint{background-image:repeating-linear-gradient(to bottom,transparent 0 43px,oklch(1 0 0/.75) 43px 44px)}
+.sec-dark{background-image:linear-gradient(200deg,oklch(.71 .175 50.9/.10),transparent 40%),repeating-linear-gradient(to bottom,transparent 0 43px,oklch(.98 .01 255/.04) 43px 44px)}
+.temp{background-image:radial-gradient(90% 70% at 20% 100%,oklch(.71 .175 50.9/.20),transparent 65%)}
+.figure-field{background-image:linear-gradient(155deg,oklch(1 0 0/.14),transparent 55%),repeating-linear-gradient(to bottom,transparent 0 43px,oklch(1 0 0/.16) 43px 44px)}
+.action-field,.num-half{background-image:linear-gradient(20deg,oklch(.71 .175 50.9/.16),transparent 45%),repeating-linear-gradient(to bottom,transparent 0 43px,oklch(.98 .01 255/.04) 43px 44px)}
+.mol,.hyp{background-image:linear-gradient(to bottom,var(--card),var(--paper))}
+footer{background-color:var(--deep-2);background-image:linear-gradient(to bottom,oklch(.71 .175 50.9/.07),transparent 200px)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-note">Independent design concept. Not affiliated with Soligenix, Inc. Official investor relations: <a href="https://ir.soligenix.com/" target="_blank" rel="noopener">ir.soligenix.com</a></div>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#main"><span class="nav-logo"><img src="img/logo.svg" alt="Soligenix" width="286" height="79"></span><span class="nav-tick">Nasdaq: SNGX</span></a>
+    <nav aria-label="Primary">
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#behcets">Behçet's</a></li>
+        <li><a href="#public-health">Vaccines</a></li>
+        <li><a href="#pipeline">Pipeline</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="https://ir.soligenix.com/sec-filings?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=nav" target="_blank" rel="noopener">SEC filings</a></li>
+        <li><a class="btn btn-primary" href="https://ir.soligenix.com/investor-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=nav" target="_blank" rel="noopener">Investor alerts <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="sec-white split hero" aria-labelledby="h-hero">
+  <div class="half text-l"><div class="half-in">
+    <p class="eyebrow">Nasdaq: SNGX · Rare disease biopharmaceutical</p>
+    <h1 id="h-hero">Rising to the challenges of rare disease treatment</h1>
+    <p class="lead">Soligenix develops products to treat rare diseases where there is an unmet medical need. Its lead areas now include dusquetide for Behçet's disease and the ThermoVax® heat-stable vaccine platform.<sup class="fn"><a href="#fn-1" id="fr-1">1</a></sup></p>
+    <p class="cta-row"><a class="btn btn-primary" href="https://ir.soligenix.com/2026-11-06-Soligenix-Announces-Recent-Updates-and-Third-Quarter-2026-Financial-Results?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=hero" target="_blank" rel="noopener">Read the Q3 2026 update <span class="arw">→</span></a><a class="btn btn-ghost" href="#pipeline">See the pipeline</a></p>
+    <ul class="proofs">
+      <li><b>7 of 8</b><span>Behçet's patients reported perceived benefit in a small, open-label Phase 2a study<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+      <li><b>2 years</b><span>Filovirus vaccine candidates held potency in storage at up to 40°C (published 2025)<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+    </ul>
+  </div></div>
+  <div class="half panel" id="hero-motif">
+    <div class="panel-in">
+      <h2 class="panel-h">Eleven regulatory designations across five candidates</h2>
+      <div class="table-scroll desig-wrap"><table class="fin desig">
+        <caption>Designations held, as described in the Q3 2026 10-Q<sup class="fn"><a href="#fn-2">2</a></sup></caption>
+        <thead><tr><th scope="col">Program</th><th scope="col">US<br>orphan</th><th scope="col">EU<br>orphan</th><th scope="col">US Fast<br>Track</th><th scope="col">UK<br>PIM</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">SGX945<small>Behçet's</small></th><td><i class="on motif-dot" style="--i:0"><span class="sr-only">Yes</span></i></td><td><i class="on motif-dot" style="--i:1"><span class="sr-only">Yes</span></i></td><td><i class="on motif-dot" style="--i:2"><span class="sr-only">Yes</span></i></td><td><i class="on motif-dot" style="--i:3"><span class="sr-only">Yes</span></i></td></tr>
+          <tr><th scope="row">SGX942<small>Oral mucositis</small></th><td><i class="off"><span class="sr-only">No</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td><td><i class="on motif-dot" style="--i:4"><span class="sr-only">Yes</span></i></td><td><i class="on motif-dot" style="--i:5"><span class="sr-only">Yes</span></i></td></tr>
+          <tr><th scope="row">RiVax®<small>Ricin toxin</small></th><td><i class="on motif-dot" style="--i:6"><span class="sr-only">Yes</span></i></td><td><i class="on motif-dot" style="--i:7"><span class="sr-only">Yes</span></i></td><td><i class="on motif-dot" style="--i:8"><span class="sr-only">Yes</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td></tr>
+          <tr><th scope="row">SuVax™<small>Sudan virus</small></th><td><i class="on motif-dot" style="--i:9"><span class="sr-only">Yes</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td></tr>
+          <tr><th scope="row">MarVax™<small>Marburg virus</small></th><td><i class="on motif-dot" style="--i:10"><span class="sr-only">Yes</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td><td><i class="off"><span class="sr-only">No</span></i></td></tr>
+        </tbody>
+      </table></div>
+      <p class="panel-note">A designation is a regulatory status. It is not an approval, and none of these products is approved.</p>
+      <button type="button" class="motif-btn" data-motif-toggle>Pause motion</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tint split flip" id="behcets" aria-labelledby="h-bd">
+  <div class="half figure-field">
+    <div class="field-in reveal">
+      <p class="huge">7<span> of </span>8</p>
+      <p class="field-label">patients reported perceived benefit with SGX945 in the Phase 2a study, completed July 2025<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    </div>
+  </div>
+  <div class="half text-r"><div class="half-in reveal">
+    <p class="eyebrow">SGX945 · Behçet's disease</p>
+    <h2 id="h-bd">A short peptide studied against the painful mouth ulcers of Behçet's disease</h2>
+    <p>Behçet's disease is an inflammatory disorder of the blood vessels, often first diagnosed in young adults. About 95% of patients have mouth sores. There are about 18,000 known cases in the US, over 50,000 in Europe and as many as 1,000,000 worldwide. Apremilast is the only approved drug.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    <ul class="ruled">
+      <li><b>Phase 2a result</b><span>Beneficial effects for 7 of 8 patients over 4 weeks of treatment, with a potentially enduring effect through 4 weeks of follow-up, in an open-label study.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+      <li><b>Tolerability</b><span>Well tolerated, with no treatment-related adverse events.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+      <li><b>Peer review</b><span>Results published in Rheumatology (Oxford) in December 2025.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+      <li><b>Designations</b><span>US Fast Track (2024) and orphan drug (2025); EU orphan drug and UK PIM (2026).<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+    </ul>
+  </div></div>
+</section>
+
+<section class="sec-white split" id="dusquetide" aria-labelledby="h-idr">
+  <div class="half text-l"><div class="half-in reveal">
+    <p class="eyebrow">Dusquetide</p>
+    <h2 id="h-idr">One first-in-class peptide that works through the body's innate defenses</h2>
+    <p>Dusquetide is an Innate Defense Regulator, a short synthetic peptide that modulates the body's response to injury and infection. It is both anti-inflammatory and anti-infective.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    <p>A double-blind, placebo-controlled Phase 1 trial in 84 healthy volunteers showed a good safety profile across all dose groups given intravenously over 7 days.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    <ul class="ruled">
+      <li><b>How it acts</b><span>A 2022 publication describes dusquetide binding the p62 protein, a scaffold involved in several signaling networks inside cells.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+      <li><b>Preclinical range</b><span>Efficacy in animal models that include mucositis, colitis, skin infection and other bacterial infections.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+    </ul>
+  </div></div>
+  <div class="half mol-col">
+  <figure class="mol">
+    <img src="img/dusquetide-model.png" alt="Three-dimensional stick model of the dusquetide peptide" width="852" height="540">
+    <figcaption>Dusquetide structure model. Company image, soligenix.com.</figcaption>
+  </figure>
+  <div class="sgx942 reveal">
+    <h3>SGX942 in oral mucositis</h3>
+    <p>Oral mucositis in head and neck cancer has no approved drug therapy. In a 111-patient Phase 2 study, the median duration of severe oral mucositis was 9 days with SGX942 1.5 mg/kg against 18 days with placebo (p=0.099, within the prespecified p&lt;0.1 threshold).<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    <p>In the Phase 3 study (results December 2020), the median was 8 days with SGX942 against 18 with placebo, and the primary endpoint did not reach statistical significance (p≤0.05). Further development depends on finding a partner, and Soligenix says it will consider designing a second Phase 3 study.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+  </div>
+  </div>
+</section>
+
+<section class="sec-dark split flip" id="public-health" aria-labelledby="h-ph">
+  <div class="half temp">
+    <div class="field-in reveal">
+      <p class="huge">40°<span>C</span></p>
+      <p class="field-label">ThermoVax® bivalent and trivalent filovirus vaccine candidates kept equivalent potency after two years of storage at up to 40°C (104°F)<sup class="fn"><a href="#fn-2">2</a></sup></p>
+      <ul class="ruled">
+      <li><b>US government backing to date</b><span>About $25 million in NIH grants to Soligenix and UT Southwestern for RiVax, plus a 2014 NIH contract that awarded a further $21.2 million. None of those funds remain.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+      <li><b>Bundibugyo virus</b><span>In June 2026 the company said it would apply with the University of Hawaiʻi for CEPI vaccine development funding.<sup class="fn"><a href="#fn-3" id="fr-3">3</a></sup></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="half text-r"><div class="half-in reveal">
+    <p class="eyebrow">Public Health Solutions</p>
+    <h2 id="h-ph">Vaccines built to travel without a cold chain</h2>
+    <p>ThermoVax is the company's method for making vaccines heat stable in a single vial that is mixed with water just before use. The segment has been supported by grants and contracts from NIAID, DTRA and BARDA.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    <ul class="ruled">
+      <li><b>Ebola, Sudan and Marburg</b><span>A thermostabilized bivalent vaccine gave 100% protection to non-human primates against lethal Sudan virus (2021) and Marburg virus (2022) challenge.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+      <li><b>RiVax® for ricin</b><span>100% protection against acute lethality in an aerosol non-human primate model; Phase 1 trials in healthy volunteers completed. It would be the first ricin vaccine, if approved.<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+    </ul>
+  </div></div>
+</section>
+
+<section class="sec-white" id="pipeline" aria-labelledby="h-pipe">
+  <div class="split pipe-intro">
+    <div class="half text-l"><div class="half-in reveal">
+      <p class="eyebrow">Pipeline</p>
+      <h2 id="h-pipe">Clinical data in Behçet's disease, psoriasis and oral mucositis</h2>
+      <p>SGX302 applies synthetic hypericin, activated by safe visible light instead of ultraviolet light, to psoriasis. In the Phase 2a study, two of four evaluable Cohort 2 patients reached "Almost Clear", and mean PASI score fell about 50% over 18 weeks. One of three evaluable Cohort 3 patients on a new gel also reached "Almost Clear". No drug-related adverse events were identified.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+      <p>A highly purified form of synthetic hypericin is covered by US and European patents expected to expire in 2036.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    </div></div>
+    <figure class="half hyp">
+      <img src="img/hypericin.png" alt="Chemical structure of synthetic hypericin, the active ingredient in SGX302" width="352" height="345">
+      <figcaption>Synthetic hypericin. Company image, soligenix.com.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <div class="pipe reveal" data-viz role="table" aria-label="Development pipeline by stage">
+      <div class="pipe-row pipe-head" role="row"><span role="columnheader">Program</span><span role="columnheader" class="stages"><em>Preclinical</em><em>Phase 1</em><em>Phase 2</em><em>Phase 3</em></span><span role="columnheader">Where it stands</span></div>
+      <div class="pipe-row" role="row"><span role="cell"><b>SGX945</b>Aphthous ulcers, Behçet's disease</span><span role="cell" class="bar" aria-label="Phase 2"><i style="--w:75%"></i></span><span role="cell">Phase 2a complete</span></div>
+      <div class="pipe-row" role="row"><span role="cell"><b>SGX302</b>Mild-to-moderate psoriasis</span><span role="cell" class="bar" aria-label="Phase 2"><i style="--w:75%"></i></span><span role="cell">Phase 2a ongoing</span></div>
+      <div class="pipe-row" role="row"><span role="cell"><b>SGX942</b>Oral mucositis, head and neck cancer</span><span role="cell" class="bar" aria-label="Phase 3"><i style="--w:100%"></i></span><span role="cell">Phase 3 done, primary endpoint not met; partner sought<sup>†</sup></span></div>
+      <div class="pipe-row ph" role="row"><span role="cell"><b>RiVax®</b>Ricin toxin vaccine</span><span role="cell" class="bar" aria-label="Phase 1"><i style="--w:50%"></i></span><span role="cell">Phase 1a, 1b and 1c complete<sup>†</sup></span></div>
+      <div class="pipe-row ph" role="row"><span role="cell"><b>ThermoVax®</b>Ricin and filovirus vaccines</span><span role="cell" class="bar" aria-label="Preclinical"><i style="--w:25%"></i></span><span role="cell">Preclinical<sup>†</sup></span></div>
+    </div>
+    <p class="pipe-note">Stages as listed in the Q3 2026 10-Q.<sup class="fn"><a href="#fn-2">2</a></sup> † Contingent on continued government contract or grant funding, or another funding source. HyBryte™ for cutaneous T-cell lymphoma was discontinued in June 2026 after an interim Phase 3 analysis recommended stopping for futility, and is not shown.<sup class="fn"><a href="#fn-4" id="fr-4">4</a></sup></p>
+  </div>
+</section>
+
+<section class="sec-tint split" id="results" aria-labelledby="h-res">
+  <div class="half text-l"><div class="half-in reveal">
+    <p class="eyebrow">Strategy and results</p>
+    <h2 id="h-res">Pursuing all strategic options, from its own portfolio to partnerships</h2>
+    <blockquote><p>"We are continuing to pursue all strategic options to maximize stockholder value, including within our own rare disease portfolio."</p><p class="cite">Christopher J. Schaber, PhD, Chief Executive Officer, November 6, 2026<sup class="fn"><a href="#fn-1">1</a></sup></p></blockquote>
+    <p>The company is evaluating partnership, licensing, merger and acquisition opportunities and government grants and contracts while advancing its pipeline.<sup class="fn"><a href="#fn-1">1</a></sup> Research and development expense was lower in the quarter mainly because the HyBryte trial ended.<sup class="fn"><a href="#fn-1">1</a></sup></p>
+    <p><a class="btn btn-primary" href="https://ir.soligenix.com/news-releases?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=results" target="_blank" rel="noopener">Explore quarterly results <span class="arw">→</span></a></p>
+  </div></div>
+  <div class="half num-half reveal">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Quarterly results"><table class="fin q">
+      <caption>US dollars in millions, unaudited</caption>
+      <thead><tr><th scope="col">Quarter ended</th><th scope="col">Sep 30, 2026</th><th scope="col">Jun 30, 2026</th><th scope="col">Mar 31, 2026</th><th scope="col">Sep 30, 2025</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Research and development</th><td class="num">0.4</td><td class="num">1.0</td><td class="num">1.8</td><td class="num">1.6</td></tr>
+        <tr><th scope="row">General and administrative</th><td class="num">1.0</td><td class="num">1.1</td><td class="num">1.1</td><td class="num">1.0</td></tr>
+        <tr><th scope="row">Net loss</th><td class="num">1.1</td><td class="num">2.0</td><td class="num">2.8</td><td class="num">2.5</td></tr>
+        <tr><th scope="row">Cash at quarter end</th><td class="num">9.0</td><td class="num">9.8</td><td class="num">6.0</td><td class="num">10.5</td></tr>
+      </tbody>
+    </table></div>
+    <p class="t-note">No revenue in these quarters. Cash includes proceeds from stock sales: $6.9 million gross under an at-market program in the first nine months of 2026.<sup class="fn"><a href="#fn-2">2</a></sup> Q3 2026 net loss is after a $0.2 million gain on extinguishment of vendor liabilities. Sources: results releases and the 10-Q.<sup class="fn"><a href="#fn-1">1</a></sup><sup class="fn"><a href="#fn-2">2</a></sup><sup class="fn"><a href="#fn-5" id="fr-5">5</a></sup><sup class="fn"><a href="#fn-6" id="fr-6">6</a></sup></p>
+  </div>
+</section>
+
+<section class="sec-white split flip" id="team" aria-labelledby="h-team">
+  <figure class="half photo">
+    <img src="img/nasdaq-interview.jpg" alt="Two people seated in an interview on the Nasdaq set with Soligenix and Nasdaq logos behind them" width="1800" height="1350">
+    <figcaption>A Soligenix interview on the Nasdaq set. Company photo, ir.soligenix.com.</figcaption>
+  </figure>
+  <div class="half text-r"><div class="half-in reveal">
+    <p class="eyebrow">Leadership</p>
+    <h2 id="h-team">Led since 2006 by a chief executive with over 30 years in pharma and biotech</h2>
+    <ul class="people">
+      <li><img src="img/schaber.jpg" alt="Christopher J. Schaber" width="267" height="245"><div><b>Christopher J. Schaber, PhD</b><span>Chairman, President and Chief Executive Officer</span></div></li>
+      <li><img src="img/donini.jpg" alt="Oreola Donini" width="683" height="1024"><div><b>Oreola Donini, PhD</b><span>SVP and Chief Scientific Officer; co-inventor of the SGX94 (dusquetide) technology</span></div></li>
+      <li><img src="img/guarino.jpg" alt="Jonathan L. Guarino" width="625" height="930"><div><b>Jonathan L. Guarino, CPA, CGMA</b><span>SVP and Chief Financial Officer</span></div></li>
+      <li><em class="mono-av" aria-hidden="true">AR</em><div><b>Adam T. Rumage</b><span>SVP, Project Management and Regulatory Affairs</span></div></li>
+    </ul>
+    <p class="board"><b>Directors elected September 2026:</b> Christopher J. Schaber, Gregg A. Lapointe, Diane L. Parks, Robert J. Rubin and Jerome B. Zeldis.<sup class="fn"><a href="#fn-7" id="fr-7">7</a></sup> Titles and biographies from the company site.<sup class="fn"><a href="#fn-8" id="fr-8">8</a></sup></p>
+  </div></div>
+</section>
+
+<section class="sec-tint split" id="news" aria-labelledby="h-news">
+  <div class="half text-l"><div class="half-in reveal">
+    <p class="eyebrow">Recent news</p>
+    <h2 id="h-news">Results, vaccine work and program updates announced in 2026</h2>
+    <ul class="news">
+      <li><time datetime="2026-11-06">Nov 6, 2026</time><a href="https://ir.soligenix.com/2026-11-06-Soligenix-Announces-Recent-Updates-and-Third-Quarter-2026-Financial-Results?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=news" target="_blank" rel="noopener">Recent updates and third quarter 2026 financial results</a></li>
+      <li><time datetime="2026-08-07">Aug 7, 2026</time><a href="https://ir.soligenix.com/2026-08-07-Soligenix-Announces-Recent-Updates-and-Second-Quarter-2026-Financial-Results?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=news" target="_blank" rel="noopener">Recent updates and second quarter 2026 financial results</a></li>
+      <li><time datetime="2026-06-08">Jun 8, 2026</time><a href="https://ir.soligenix.com/2026-06-08-Soligenix-Applying-for-Vaccine-Development-Funding-for-Bundibugyo-Ebola-Vaccine?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=news" target="_blank" rel="noopener">Applying for vaccine development funding for a Bundibugyo Ebola vaccine</a></li>
+      <li><time datetime="2026-05-26">May 26, 2026</time><a href="https://ir.soligenix.com/2026-05-26-Suitability-of-Vaccine-Platform-for-Bundibugyo-Virus,-Cause-of-the-Ebola-Outbreak-in-Congo?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=news" target="_blank" rel="noopener">Suitability of the vaccine platform for Bundibugyo virus</a></li>
+    </ul>
+  </div></div>
+  <div class="half action-field">
+    <div class="field-in reveal">
+      <h3>Follow Soligenix</h3>
+      <p>Sign up on the company's investor site for email alerts.</p>
+      <p class="cta-col"><a class="btn btn-primary-light" href="https://ir.soligenix.com/investor-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=investors" target="_blank" rel="noopener">Sign up for investor alerts <span class="arw">→</span></a>
+      <a class="btn btn-ghost-light" href="https://ir.soligenix.com/sec-filings?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=investors" target="_blank" rel="noopener">Read SEC filings</a></p>
+      <address>Soligenix, Inc.<br>29 Emmons Drive, Suite B-10<br>Princeton, New Jersey 08540<br><a href="tel:+16095388200">609-538-8200</a><br><a href="https://www.soligenix.com/about/contact/" target="_blank" rel="noopener">Contact form</a></address>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+<div class="sources-wrap">
+  <p class="f-links"><a href="https://ir.soligenix.com/sec-filings?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">SEC filings</a><a href="https://www.sec.gov/edgar/browse/?CIK=812796" target="_blank" rel="noopener">EDGAR filing list</a><a href="https://ir.soligenix.com/investor-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=soligenix-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Investor alerts</a></p>
+  <h2 class="src-h">Sources</h2>
+  <ol class="sources">
+    <li id="fn-1"><a href="https://ir.soligenix.com/2026-11-06-Soligenix-Announces-Recent-Updates-and-Third-Quarter-2026-Financial-Results" target="_blank" rel="noopener">Company release, "Recent Updates and Third Quarter 2026 Financial Results", November 6, 2026</a></li>
+    <li id="fn-2"><a href="https://www.sec.gov/Archives/edgar/data/812796/000110465926123855/sngx-20260930x10q.htm" target="_blank" rel="noopener">Form 10-Q for the quarter ended September 30, 2026, filed November 6, 2026</a></li>
+    <li id="fn-3"><a href="https://ir.soligenix.com/2026-06-08-Soligenix-Applying-for-Vaccine-Development-Funding-for-Bundibugyo-Ebola-Vaccine" target="_blank" rel="noopener">Company release, "Applying for Vaccine Development Funding for Bundibugyo Ebola Vaccine", June 8, 2026</a></li>
+    <li id="fn-4"><a href="https://www.sec.gov/Archives/edgar/data/812796/000110465926073430/sngx-20260610x8k.htm" target="_blank" rel="noopener">Form 8-K filed June 12, 2026 (HyBryte program termination)</a></li>
+    <li id="fn-5"><a href="https://ir.soligenix.com/2026-08-07-Soligenix-Announces-Recent-Updates-and-Second-Quarter-2026-Financial-Results" target="_blank" rel="noopener">Company release, "Recent Updates and Second Quarter 2026 Financial Results", August 7, 2026</a></li>
+    <li id="fn-6"><a href="https://ir.soligenix.com/2026-05-08-Soligenix-Announces-Recent-Updates-and-First-Quarter-2026-Financial-Results" target="_blank" rel="noopener">Company release, "Recent Updates and First Quarter 2026 Financial Results", May 8, 2026</a></li>
+    <li id="fn-7"><a href="https://www.sec.gov/Archives/edgar/data/812796/000110465926109329/sngx-20260917x8k.htm" target="_blank" rel="noopener">Form 8-K filed September 21, 2026 (annual meeting results)</a></li>
+    <li id="fn-8"><a href="https://www.soligenix.com/about/executive-team/" target="_blank" rel="noopener">Soligenix website, Executive Team</a></li>
+  </ol>
+</div>
+    <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official Soligenix investor relations website. It is not affiliated with, endorsed by, or maintained by Soligenix, Inc. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://ir.soligenix.com/">ir.soligenix.com</a>.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the development of dusquetide (SGX945 and SGX942), SGX302 and the vaccine programs, clinical and regulatory outcomes, government funding, strategic transactions, the ability to obtain financing and to continue as a going concern, and the ability to maintain the Nasdaq listing. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings.</p>
+  </div>
+</footer>
+
+<script>
+/* mediaconsole motion: inlined by scaffold.mjs at the end of body, identical on every page; never edit it.
+   Sets html.js, runs the ONE reveal observer (fires the mc:reveal hook), scroll-spy, hamburger aria, and the
+   #hero-motif .paused toggle (off-screen, hidden tab, [data-motif-toggle]). Null-guarded: a failure reveals everything. */
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO='IntersectionObserver' in window;
+  function fire(el,name,detail){
+    var ev;
+    try{ev=new CustomEvent(name,{bubbles:true,detail:detail})}
+    catch(x){ev=d.createEvent('CustomEvent');ev.initCustomEvent(name,true,false,detail)}
+    el.dispatchEvent(ev);
+  }
+  /* mc:reveal fires ONCE per .reveal element, bubbling, as .in lands; detail.reduced is true under reduced motion.
+     Components hook here (counters.js) instead of adding a second observer. */
+  function show(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    fire(el,'mc:reveal',{reduced:reduce});
+  }
+  try{
+    var els=[].slice.call(d.querySelectorAll('.reveal'));
+    if(reduce||!hasIO){els.forEach(show)}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);show(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }
+  }catch(err){root.classList.remove('js');[].forEach.call(d.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  try{
+    var burger=d.querySelector('.nav-burger'),links=d.getElementById('nav-links'),nav=d.querySelector('.site-nav');
+    if(burger&&links){
+      var setOpen=function(o){links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false')};
+      burger.addEventListener('click',function(){setOpen(!links.classList.contains('open'))});
+      links.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setOpen(false)});
+      d.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&links.classList.contains('open')){setOpen(false);burger.focus()}});
+    }
+    if(nav){var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  }catch(err){}
+  try{
+    var na=[].slice.call(d.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+    if(na.length&&hasIO){
+      var so=new IntersectionObserver(function(en){en.forEach(function(e){
+        if(!e.isIntersecting)return;var id='#'+e.target.id;
+        na.forEach(function(a){var on=a.getAttribute('href')===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      })},{rootMargin:'-40% 0px -55% 0px'});
+      na.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)so.observe(t)});
+    }
+  }catch(err){}
+  /* hero motif pause: toggles .paused on #hero-motif (off-screen, hidden tab, or the user's [data-motif-toggle]).
+     The class is the whole contract: substrate CSS pauses every CSS animation inside it; JS motifs watch it (wave.js). */
+  try{
+    var motif=d.getElementById('hero-motif');
+    if(motif&&!reduce){
+      var hero=d.getElementById('hero')||motif,hv=true,user=false,tg=[].slice.call(d.querySelectorAll('[data-motif-toggle]'));
+      var sm=function(){var p=user||!hv||d.hidden;motif.classList.toggle('paused',p)};
+      if(hasIO)new IntersectionObserver(function(en){en.forEach(function(e){hv=e.isIntersecting});sm()},{threshold:0}).observe(hero);
+      d.addEventListener('visibilitychange',sm);
+      tg.forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){user=!user;tg.forEach(function(t){t.setAttribute('aria-pressed',user?'true':'false')});sm()});
+      });
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
